@@ -118,3 +118,6 @@ ai-edge-gallery/
 # Python bytecode from .claude/hooks (would keep the publish guard's dirty-tree check permanently non-empty)
 __pycache__/
 *.pyc
+
+# FVM: per-machine SDK cache and symlinks. The project's pin is .fvmrc.
+.fvm/
